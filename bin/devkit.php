@@ -51,7 +51,7 @@ trait Tools
 }
 
 $application = new Application('Toolbox DevKit', 'dev');
-$application->add(
+$application->addCommand(
     new class extends CliCommand
     {
         use Tools;
@@ -101,7 +101,7 @@ $application->add(
         }
     }
 );
-$application->add(
+$application->addCommand(
     new class extends CliCommand
     {
         use Tools;
@@ -188,7 +188,7 @@ CMD;
         }
     }
 );
-$application->add(
+$application->addCommand(
     new class extends CliCommand
     {
         use Tools;

@@ -23,7 +23,7 @@ jobs:
             OPENCODE_VERSION: "2.5.0"
             OPENCODE_MODEL: opencode-go/glm-5.3-flash
         steps:
-            -   uses: actions/checkout@v5
+            -   uses: actions/checkout@v6
                 with:
                     ref: ${{ github.event.workflow_run.head_sha }}
 

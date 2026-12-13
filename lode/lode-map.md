@@ -23,5 +23,5 @@ Hierarchical index of all lode files.
 
 ## Directories
 
-- [plans/](plans/) — roadmaps & TODOs (empty; add roadmap.md when planning starts)
+- [plans/](plans/) - roadmaps, TODOs, and other plans stored as Kanban board files. See [plans.md](plans.md) for format and tooling.
 - [tmp/](tmp/) — git-ignored session scraps (not indexed here)
